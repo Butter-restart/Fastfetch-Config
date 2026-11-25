@@ -2,8 +2,16 @@
 
 so I put a "Tess" banner at the top, kept a ghost logo (`ghost.txt`) cuz like why not, and set up sectioned boxes with red keys, progress bars, and pacman colors at the bottom.
 
+## Peeeewop
+
+Took me like an hour but I like how it looks
+<img width="1545" height="926" alt="Fastfetchimg" src="https://github.com/user-attachments/assets/aeaf23de-a925-4c1f-aa94-85b2f03ded5f" />
+
+
+
 ## SO YOU WANNA USE THIS EH 
 
+Warning: Don’t blindly use my settings unless you know what that entails. Use at your own risk!
 drop the files into `~/.config/fastfetch/`:
 if you dont have that directory (peasant) 
 then 
