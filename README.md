@@ -29,5 +29,6 @@ fastfetch
 
 ## notes / things to keep in mind
 
+-You need a linux based os 
 - you'll want a nerd font set in your terminal or some of the icons/lines will look like boxes.
 - if you swap the logo in `config.jsonc`, keep the path pointing to `~/.config/fastfetch/...` so it finds the file no matter where you run `fastfetch` from.
